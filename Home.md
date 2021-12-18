@@ -7,6 +7,7 @@ This wiki is the main source of documentation for the users and developers of th
  ### - Software Design
 ###  - Documentation
 
+
 ### Software Design
 As the title of the project entails, the program is designed to allow users to perform COVID-19 self-assessment as well as book appointments at timeslots of their liking. To accomplish this, the user will need to provide various inputs to the program, which in turn fulfills various conditions and triggers functions within the program. A flowchart explaining the program’s logic and model can be found in Appendix A. 
 
