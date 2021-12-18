@@ -2,12 +2,11 @@ Welcome to the COVID-19-ASSESSMENT-APPOINTMENT-APPLICATION wiki!
 This wiki is the main source of documentation for the users and developers of the software. Please read the [README file]() which provides a brief description of the application and the instructions to build, test, and execute the application.
 
 ## Table of Contents
-###  - Project Description
-###  - Software Requirements
- ### - Software Design
-###  - Documentation
+###  Project Description
+###  Software Requirements
+###  Software Design
+###  Documentation
 
-***
 
 ### Software Design
 As the title of the project entails, the program is designed to allow users to perform COVID-19 self-assessment as well as book appointments at timeslots of their liking. To accomplish this, the user will need to provide various inputs to the program, which in turn fulfills various conditions and triggers functions within the program. A flowchart explaining the program’s logic and model can be found in Appendix A. 
