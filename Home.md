@@ -58,4 +58,4 @@ The final part of the program prompts a confirmation to the user on-screen once 
  
 ## Documentation
 - [Developer Documentation](https://github.com/owiekris/COVID-19-ASSESSMENT-APPOINTMENT-APPLICATION/wiki/4.-Developer-Documentation)
-- [User Documentation](https://github.com/owiekris/COVID-19-ASSESSMENT-APPOINTMENT-APPLICATION/wiki/3.-User-Documentation)
+- [User Documentation](https://github.com/owiekris/COVID-19-ASSESSMENT-APPOINTMENT-APPLICATION/wiki/3.-User-Documentation:-How-to-Use)
