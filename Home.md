@@ -1,20 +1,26 @@
 Welcome to the COVID-19-ASSESSMENT-APPOINTMENT-APPLICATION wiki!
 This wiki is the main source of documentation for the users and developers of the software. Please read the [README file]() which provides a brief description of the application and the instructions to build, test, and execute the application.
 
-## Table of Contents
+# Table of Contents
 * [Project Description](https://github.com/owiekris/COVID-19-ASSESSMENT-APPOINTMENT-APPLICATION/wiki#project-description)
 * [Software Requirements](https://github.com/owiekris/COVID-19-ASSESSMENT-APPOINTMENT-APPLICATION/wiki#software-requirements)
 * [Software Design](https://github.com/owiekris/COVID-19-ASSESSMENT-APPOINTMENT-APPLICATION/wiki#software-design)
 * [Documentation](https://github.com/owiekris/COVID-19-ASSESSMENT-APPOINTMENT-APPLICATION/wiki#documentation)
 
-### Project Description
+## Project Description
 COVID-19 has dramatically changed people’s lives and caused major shift in the health sector, from digitization of healthcare to advancements in medicine. Various healthcare apps have been deployed in response to COVID-19 to reduce exposure, monitor symptoms, spread awareness, etc. In addition, various communication & media techniques have been utilized to relay information to the public. Terms such as “flatten the curve” became a particularly useful way to spread awareness to vast audiences and encourage vaccination over a brief time using social media and television networks [1]. Similarly, COVID-19 screening, assessment, and booking tools have made healthcare access easier. However, most tools are secluded from each other or developed in silos, which can cause confusion and accessibility issues for users lacking computer experience. Thus, our group’s goal is to centralize these three aspects of COVID-19 digitization - Screening, Assessment, & Appointment - to provide a one-stop-shop with good user experience, reliability, and fast response.  
 
 There have already been a few challenges in these COVID-19 tools - for example, in the US, the Vaccine Administration Management System (VAMS) directed clinic administrators to patient portal instead of the administrators’ portal, and sometimes did not allow patients to book vaccine appointments. It also had compatibility issues as it only worked on the Chrome browser and was not fully compatible with smartphones [2]. Other challenges may include conflicting appointments for same day booking due to prior cancellations, data mismatch for users with same names, etc.  
 
 In this project, we propose a covid screening program that helps businesses and individuals to manage their COVID-19 health status in a pandemic. Through this software, Users will be able to book vaccine appointments, perform covid status screening, manage booking appointments and receive email receipts of booked appointments.
 
-### Software Design
+### References 
+
+[1] B. Tang, "COVID-19: An accidental catalyst for change in the Canadian health care system", BC Medical Journal, vol. 62, no. 7, pp. 242-243, 2020. Available: https://bcmj.org/premise-covid-19/covid-19-accidental-catalyst-change-canadian-health-care-system. [Accessed 8 October 2021]. 
+
+[2] C. Ferguson, "What went wrong with America’s $44 million vaccine data system?", MIT Technology Review, 2021. [Online]. Available: https://www.technologyreview.com/2021/01/30/1017086/cdc-44-million-vaccine-data-vams-problems/. [Accessed: 08- Oct- 2021]. 
+
+## Software Design
 
 As the title of the project entails, the program is designed to allow users to perform COVID-19 self-assessment as well as book appointments at timeslots of their liking. To accomplish this, the user will need to provide various inputs to the program, which in turn fulfills various conditions and triggers functions within the program. A flowchart explaining the program’s logic and model can be found in Appendix A. 
 
