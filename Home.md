@@ -7,6 +7,10 @@ This wiki is the main source of documentation for the users and developers of th
 * [Software Design](https://github.com/owiekris/COVID-19-ASSESSMENT-APPOINTMENT-APPLICATION/wiki#software-design)
 * [Documentation](https://github.com/owiekris/COVID-19-ASSESSMENT-APPOINTMENT-APPLICATION/wiki#documentation)
 
+### Project Description
+COVID-19 has dramatically changed people’s lives and caused major shift in the health sector, from digitization of healthcare to advancements in medicine. Various healthcare apps have been deployed in response to COVID-19 to reduce exposure, monitor symptoms, spread awareness, etc. In addition, various communication & media techniques have been utilized to relay information to the public. Terms such as “flatten the curve” became a particularly useful way to spread awareness to vast audiences and encourage vaccination over a brief time using social media and television networks [1]. Similarly, COVID-19 screening, assessment, and booking tools have made healthcare access easier. However, most tools are secluded from each other or developed in silos, which can cause confusion and accessibility issues for users lacking computer experience. Thus, our group’s goal is to centralize these three aspects of COVID-19 digitization - Screening, Assessment, & Appointment - to provide a one-stop-shop with good user experience, reliability, and fast response.  
+
+There have already been a few challenges in these COVID-19 tools - for example, in the US, the Vaccine Administration Management System (VAMS) directed clinic administrators to patient portal instead of the administrators’ portal, and sometimes did not allow patients to book vaccine appointments. It also had compatibility issues as it only worked on the Chrome browser and was not fully compatible with smartphones [2]. Other challenges may include conflicting appointments for same day booking due to prior cancellations, data mismatch for users with same names, etc.  
 
 ### Software Design
 
