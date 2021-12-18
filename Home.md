@@ -12,7 +12,7 @@ COVID-19 has dramatically changed people’s lives and caused major shift in the
 
 There have already been a few challenges in these COVID-19 tools - for example, in the US, the Vaccine Administration Management System (VAMS) directed clinic administrators to patient portal instead of the administrators’ portal, and sometimes did not allow patients to book vaccine appointments. It also had compatibility issues as it only worked on the Chrome browser and was not fully compatible with smartphones [2]. Other challenges may include conflicting appointments for same day booking due to prior cancellations, data mismatch for users with same names, etc.  
 
-In this project, we propose a covid screening program that helps businesses and individuals to manage their COVID-19 health status in a pandemic. Through this software,  Users will be able to manage appointment bookings,  their health status in a pandemic. Software includes a CSV database setup which keeps the current health status and vaccine appointment status of the users. 
+In this project, we propose a covid screening program that helps businesses and individuals to manage their COVID-19 health status in a pandemic. Through this software, Users will be able to book vaccine appointments, perform covid status screening, manage booking appointments and receive email receipts of booked appointments.
 
 ### Software Design
 
