@@ -12,3 +12,6 @@ After installing Cygwin, open a Windows terminal (type cmd on your Windows searc
 cd c:\\cygwin64
 setup-x86_64.exe -q -P chere -P wget -P gcc-g++ -P make -P diffutils -P libmpfr-devel -P libgmp-devel -P libmpc-devel -P git -P cmake
 ```
+## macOS Users
+
+## Linux Users
