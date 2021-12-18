@@ -57,5 +57,5 @@ If the user selects option 4, the program will cease running and close.
 The final part of the program prompts a confirmation to the user on-screen once they have booked an appointment. It will also print a .txt file and send an e-mail as receipts. The program will then cease running & close. Please note that the program will store all information entered by the user in a .csv or .txt file. 
  
 ## Documentation
-- Developer Documentation
-- User Documentation
+- [Developer Documentation](https://github.com/owiekris/COVID-19-ASSESSMENT-APPOINTMENT-APPLICATION/wiki/4.-Developer-Documentation)
+- [User Documentation](https://github.com/owiekris/COVID-19-ASSESSMENT-APPOINTMENT-APPLICATION/wiki/3.-User-Documentation)
