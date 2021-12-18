@@ -20,6 +20,24 @@ In this project, we propose a covid screening program that helps businesses and 
 
 [2] C. Ferguson, "What went wrong with America’s $44 million vaccine data system?", MIT Technology Review, 2021. [Online]. Available: https://www.technologyreview.com/2021/01/30/1017086/cdc-44-million-vaccine-data-vams-problems/. [Accessed: 08- Oct- 2021]. 
 
+## Software Requirements
+1. Collect the identification information of user using Predefined Dataset of questions and provide unique client identification number for further tracking of status. 
+
+2. To develop an algorithm which can classify user based on given answer and allocate further task to be done. 
+
+Symptomatic Users: Ask user to isolate and inform their steward. 
+
+Asymptomatic Users (non-vaccinated/Partially): Find suitable slot and allocate appointment of user’s choice. 
+
+Asymptomatic Users (vaccinated): Authenticate their vaccination status and terminate. 
+
+3. Create appointment booking system, which can allocate new booking or modify existing booking. 
+
+4. Update and Notify users with e-receipt as acknowledgement. 
+
+5. Create time-stamped reports of the allocated appointments. The report must synchronize & update if appointment status is changed. 
+
+6. Maintain an updated private database of all registered users. 
 ## Software Design
 
 As the title of the project entails, the program is designed to allow users to perform COVID-19 self-assessment as well as book appointments at timeslots of their liking. To accomplish this, the user will need to provide various inputs to the program, which in turn fulfills various conditions and triggers functions within the program. A flowchart explaining the program’s logic and model can be found in Appendix A. 
