@@ -25,11 +25,11 @@ In this project, we propose a covid screening program that helps businesses and 
 
 2. To develop an algorithm which can classify user based on given answer and allocate further task to be done. 
 
-Symptomatic Users: Ask user to isolate and inform their steward. 
+   - Symptomatic Users: Ask user to isolate and inform their steward. 
 
-Asymptomatic Users (non-vaccinated/Partially): Find suitable slot and allocate appointment of user’s choice. 
+   - Asymptomatic Users (non-vaccinated/Partially): Find suitable slot and allocate appointment of user’s choice. 
 
-Asymptomatic Users (vaccinated): Authenticate their vaccination status and terminate. 
+   - Asymptomatic Users (vaccinated): Authenticate their vaccination status and terminate. 
 
 3. Create appointment booking system, which can allocate new booking or modify existing booking. 
 
