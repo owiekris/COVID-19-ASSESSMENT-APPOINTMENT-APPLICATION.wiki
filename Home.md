@@ -9,6 +9,7 @@ This wiki is the main source of documentation for the users and developers of th
 
 
 ### Software Design
+
 As the title of the project entails, the program is designed to allow users to perform COVID-19 self-assessment as well as book appointments at timeslots of their liking. To accomplish this, the user will need to provide various inputs to the program, which in turn fulfills various conditions and triggers functions within the program. A flowchart explaining the program’s logic and model can be found in Appendix A. 
 
 Once the program starts, the user is asked if they are a new or returning user. The program will accept 0 for old and 1 for new users. If the user specified that they are a new user, the program will take them to the New User interface. Here, the user will be asked to enter their First & last name, Postal Code, e-mail address, and their Health Card Number. If the user specified that they are old, the program will ask for their Health Card number to check if they are in fact already registered in the program’s database. The program will then perform a simple search for the entered Health Card number in the CSV file where all data is stored and return an error message if not found. If the health card number is not found, an error message will be displayed, and the user will be directed to the New User interface.  
